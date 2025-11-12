@@ -1,0 +1,5 @@
+{
+  "name": "Simplificador de Álgebra Booleana",
+  "description": "Una aplicación web minimalista que simplifica expresiones de álgebra booleana y proporciona una explicación detallada paso a paso del proceso utilizando Gemini.",
+  "requestFramePermissions": []
+}
